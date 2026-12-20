@@ -1,0 +1,135 @@
+{
+  "created_utc": "2026-12-17T17:11:31Z",
+  "config": {
+    "seed": 42,
+    "datasets": [
+      "bpseq:rnastralign"
+    ],
+    "split": "train",
+    "min_loop": 3,
+    "max_len": 200,
+    "n_per_family": 40,
+    "min_family_n": 10,
+    "jaccard_max": 0.5,
+    "demo": false,
+    "kmax": 15,
+    "ks": [
+      1,
+      3,
+      5,
+      8,
+      10,
+      15
+    ],
+    "report_k": 8,
+    "noises": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "eta_floor": 0.02,
+    "misspec_true": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "misspec_assumed": [
+      0.02,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "primary_params": "turner2004",
+    "committee_params": [
+      "turner2004",
+      "andronescu2007",
+      "turner1999",
+      "langdon2018"
+    ],
+    "temperature": 37.0,
+    "pmin": 0.005,
+    "gamma": 1.0,
+    "evoi_candidates": 6,
+    "evoi_etas": [
+      0.0,
+      0.2
+    ],
+    "n_samples": 1000,
+    "eta_grid": [
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45
+    ],
+    "ess_frac": 0.2,
+    "refold_per_family": 15,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "refold_seeds": 1,
+    "prior_names": [
+      "uniform",
+      "optimistic",
+      "pessimistic",
+      "beta"
+    ],
+    "strict_validation": true,
+    "transfer_overlap_jaccard": 0.5,
+    "n_boot": 10000,
+    "n_perm": 20000,
+    "equiv_margin": 0.01,
+    "gain_threshold": 0.1,
+    "eta_grid_fine": [
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45
+    ],
+    "probe_m": 2
+  },
+  "n_rnas": 120,
+  "dataset_sha256": "5ae7ea300096ff9c7ced4878b20a3551ac889979ab165449f005d587a9ec2790",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "numba": "0.64.0",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "datasets": "5.0.1",
+    "ViennaRNA": "2.8.0"
+  },
+  "engine": "vienna",
+  "profile": "full",
+  "committee": [
+    "turner2004",
+    "andronescu2007",
+    "turner1999",
+    "langdon2018"
+  ],
+  "n_shards": 1140,
+  "transfer_dataset_sha256": "8704db8bf91779f082b6646473d8545b109ffab1fe1c3ca593ce74546543dd96",
+  "n_transfer_rnas": 120
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# large generated files (recreated by the compute phase)
+results/shards/
+results/results.csv
+rnainteract_results.zip
